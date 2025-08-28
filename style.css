@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tektur", sans-serif;
+}
+
+body {
+    background-color: #010c1b;
+
+}
+
+.info {
+    height: 50px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+svg {
+    height: 40px;
+    width: 30px;
+}
+
+.social_media-info {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+p {
+    display: inline;
+    font-size: medium;
+    color: white;
+    text-align: center;
+}
+
+.email-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fuo {
+    /* display: inline; */
+    font-size: medium;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    background-color: #1b1b1b;
+    height: 70px;
+    width: 100%;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bar {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin-left: 30px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading {
+    background-image: url(https://imgcdn.stablediffusionweb.com/2024/3/8/d90e9fae-f669-4d73-8627-f9da55d5976d.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 100%;
+    padding: 10% 5%;
+    font-family: Helvetica;
+    object-fit: contain;
+}
+
+.welcome {
+    width: 450px;
+    color: white;
+    /* margin: 30px 10px; */
+
+}
+
+button {
+    color: white;
+    background-color: red;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.user {
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h5 {
+    color: #fff;
+    margin-right: 30px;
+}
+
+main {
+    background-color: #010c1b;
+    height: 1000px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.large-txt {
+    font-size: 80px;
+    font-weight: 600;
+
+}
+
+.small-txt {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.install {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 375px;
+}
+
+.apple-store,
+.google-play {
+    border-radius: 10px;
+    margin-top: 40px;
+    height: 50px;
+}
+
+.pc {
+    background-color: #1b1b1b;
+    /* margin-left: 2%; */
+    height: 100px;
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+
+}
+
+.mobile {
+    background-color: #1b1b1b;
+    margin-left: 2%;
+    height: 100px;
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.pc-txt {
+    display: block;
+    padding-right: 100px;
+}
+
+.view-games {
+    display: inline;
+    padding-right: 20px;
+    color: red;
+}
+
+mobile-txt {
+    display: block;
+    padding-right: 100px;
+}
+
+.xbox {
+    background-color: #1b1b1b;
+    margin-left: 2%;
+    height: 100px;
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.xbox-txt {
+    display: block;
+    padding-right: 100px;
+}
+
+.ps4 {
+    background-color: #1b1b1b;
+    margin-left: 2%;
+    height: 100px;
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.ps4-txt {
+    display: block;
+    padding-right: 100px;
+}
+
+.view-options {
+    /* margin-top: 10px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    color: black;
+}
+
+.games {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 15px;
+    row-gap: 170px;
+    flex-wrap: wrap;
+}
+
+.card {
+    height: 350px;
+    border-radius: 15px;
+    background-color:white;
+    width: 21%;
+}
+.card-body{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.pic{
+    height: 100%;
+    width: 100%;
+}
+.card-footer{
+    height: 30%;
+}
+.price{
+    color: red;
+}
